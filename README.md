@@ -24,7 +24,8 @@ All results are from simulation, as reported in the accepted paper.
 
 | Finding | Result |
 |---|---|
-| Held-out median task error (lower is better) | **288** differentiable rollout, 542 Bayesian optimization, 633 brute-force network |
+| Held-out median task error (lower is better) | **288** differentiable rollout, 445 fixed gains (0.8, 1.7), 542 Bayesian optimization, 633 brute-force network |
+| Held-out median cross-track error | 0.147 m differentiable rollout, 0.112 m fixed gains (0.8, 1.7), 0.112 m Bayesian optimization, 0.085 m brute-force network |
 | Search cost against the exhaustive grid | Bayesian optimization uses 100x fewer rollouts per target |
 | Theoretical arrival bound | met by all 12,509 monitored halt-rule segments |
 | Control computation | 10.5 microseconds per tick (median) |
